@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>অনলাইন কাজ</title>
+<style>
+body{margin:0;background:#f4f4f4;color:#111;font-family:Arial,sans-serif}
+header{background:#111;color:white;text-align:center;padding:25px}
+main{max-width:450px;margin:20px auto;padding:15px}
+.card{background:white;padding:20px;border-radius:12px;margin-bottom:15px}
+input{width:95%;padding:12px;margin:7px 0;border:1px solid #ccc;border-radius:7px}
+button{width:100%;padding:13px;background:#111;color:white;border:0;border-radius:8px;margin-top:12px;font-size:16px}
+p{color:#666;line-height:1.6}
+</style>
+</head>
+<body>
+<header><h1>অনলাইন কাজ</h1><p>আপনার কাজের ড্যাশবোর্ড</p></header>
+<main>
+<div class="card" id="register">
+<h2>নতুন অ্যাকাউন্ট খুলুন</h2>
+<input id="name" placeholder="আপনার নাম">
+<input id="phone" placeholder="মোবাইল নম্বর">
+<input id="pass" type="password" placeholder="পাসওয়ার্ড">
+<button onclick="signup()">রেজিস্ট্রেশন করুন</button>
+<p id="msg"></p>
+</div>
+<div class="card" id="dashboard" hidden>
+<h2>স্বাগতম <span id="welcome"></span></h2>
+<p>আপনার ডেমো অ্যাকাউন্ট তৈরি হয়েছে।</p>
+<h3>ডেমো আয়: ৳০</h3>
+<p>এখানে কাজের তালিকা দেখানো হবে।</p>
+<button onclick="location.reload()">লগআউট</button>
+</div>
+</main>
+<script>
+function signup(){
+let n=document.getElementById('name').value;
+let p=document.getElementById('phone').value;
+let w=document.getElementById('pass').value;
+if(!n||!p||!w){document.getElementById('msg').innerText='সব তথ্য পূরণ করুন';return}
+document.getElementById('welcome').innerText=n;
+document.getElementById('register').hidden=true;
+document.getElementById('dashboard').hidden=false;
+}
+</script>
+</body>
+</html>
