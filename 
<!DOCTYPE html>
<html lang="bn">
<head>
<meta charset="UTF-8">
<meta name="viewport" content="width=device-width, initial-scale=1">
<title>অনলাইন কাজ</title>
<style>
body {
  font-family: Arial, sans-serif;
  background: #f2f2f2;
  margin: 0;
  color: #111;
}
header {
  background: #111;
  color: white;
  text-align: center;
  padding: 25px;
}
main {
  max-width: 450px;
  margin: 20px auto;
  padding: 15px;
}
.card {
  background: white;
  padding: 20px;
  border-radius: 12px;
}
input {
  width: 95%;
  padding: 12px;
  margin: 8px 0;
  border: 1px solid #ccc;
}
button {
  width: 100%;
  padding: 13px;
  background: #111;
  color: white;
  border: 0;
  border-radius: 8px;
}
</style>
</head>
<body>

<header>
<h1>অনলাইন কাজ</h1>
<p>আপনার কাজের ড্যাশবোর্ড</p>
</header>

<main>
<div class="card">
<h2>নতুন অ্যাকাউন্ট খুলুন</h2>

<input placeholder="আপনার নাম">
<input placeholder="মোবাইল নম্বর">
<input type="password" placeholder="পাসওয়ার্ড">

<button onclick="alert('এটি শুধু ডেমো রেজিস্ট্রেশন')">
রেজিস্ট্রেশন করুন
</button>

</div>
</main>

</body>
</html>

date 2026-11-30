@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>অনলাইন কাজ</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 0;
+  color: #111;
+}
+header {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+main {
+  max-width: 450px;
+  margin: 20px auto;
+  padding: 15px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+input {
+  width: 95%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+}
+button {
+  width: 100%;
+  padding: 13px;
+  background: #111;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>অনলাইন কাজ</h1>
+<p>আপনার কাজের ড্যাশবোর্ড</p>
+</header>
+
+<main>
+<div class="card">
+<h2>নতুন অ্যাকাউন্ট খুলুন</h2>
+
+<input placeholder="আপনার নাম">
+<input placeholder="মোবাইল নম্বর">
+<input type="password" placeholder="পাসওয়ার্ড">
+
+<button onclick="alert('এটি শুধু ডেমো রেজিস্ট্রেশন')">
+রেজিস্ট্রেশন করুন
+</button>
+
+</div>
+</main>
+
+</body>
+</html>
